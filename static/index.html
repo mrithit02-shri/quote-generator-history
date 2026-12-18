@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote Generator with History</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="app-header">
+        <div>
+          <h1>Quote Generator with History</h1>
+          <p class="subtitle">
+            Fetch inspiring quotes via Flask and persist unique quotes in SQLite.
+          </p>
+        </div>
+        <button id="new-quote-btn" class="btn-primary" type="button">
+          New Quote
+        </button>
+      </header>
+
+      <div
+        id="status-banner"
+        class="status-banner hidden"
+        role="status"
+        aria-live="polite"
+      ></div>
+
+      <section class="card quote-card" aria-labelledby="current-quote-heading">
+        <div class="card-header">
+          <h2 id="current-quote-heading">Current Quote</h2>
+          <span id="duplicate-badge" class="badge hidden">
+            Already in history
+          </span>
+        </div>
+        <blockquote id="quote-text" class="quote-text">
+          Click "New Quote" to fetch a quote.
+        </blockquote>
+        <p id="quote-author" class="quote-author"></p>
+      </section>
+
+      <section class="card history-card" aria-labelledby="history-heading">
+        <div class="card-header">
+          <h2 id="history-heading">Recent History (Last 10)</h2>
+          <span id="history-count" class="history-count">0 saved</span>
+        </div>
+        <p id="history-empty" class="empty-state">
+          No quotes saved yet. Click "New Quote" to get started.
+        </p>
+        <ul id="history-list" class="history-list"></ul>
+      </section>
+    </main>
+
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
