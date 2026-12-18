@@ -102,4 +102,7 @@ python check_quotes.py --base http://127.0.0.1:5000 --after-restart
 
 ## Screenshot
 
+<img width="1365" height="606" alt="image" src="https://github.com/user-attachments/assets/edd6634e-748f-4bef-a518-94adfc62426d" />
+
+
 ![Quote Generator with History](screenshots/app.png)
